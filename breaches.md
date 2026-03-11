@@ -33,6 +33,7 @@
 * [ELeaks: forum](https://eleaks.to/)
 * [https://ghostproject.fr/](https://ghostproject.fr/)
 * [https://www.hotsheet.com/inoitsu/](https://www.hotsheet.com/inoitsu/)
+* [https://www.hudsonrock.com/threat-intelligence-cybercrime-tools](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
 * [https://intelx.io/](https://intelx.io/)
 * [https://leakcheck.net/](https://leakcheck.net/)
 * [https://leaked.domains/](https://leaked.domains/)
