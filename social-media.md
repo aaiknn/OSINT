@@ -31,7 +31,7 @@ Also see [[identification]].
 ### Username Enumeration
 * [https://userhunt.co/](https://userhunt.co/)
 * [https://one-plus.github.io/](https://one-plus.github.io/)
-* [Usersearch.org social network search engine](https://usersearch.org/)
+* [UserSearch.com social network search engine](https://usersearch.com/)
 * [Iojw/socialscan: Python lib and CLI for querying username and email usage on online platforms](https://github.com/iojw/socialscan)
 * [Sherlock-project/sherlock: Cross-network username-based discovery](https://github.com/sherlock-project/sherlock)
 
